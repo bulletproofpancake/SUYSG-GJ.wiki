@@ -25,3 +25,4 @@ Create a game similar to this:
 
 ## Resources
 [Flock Algorithm Tutorial by Board to Bits](https://youtube.com/playlist?list=PL5KbKbJ6Gf99UlyIqzV1UpOzseyRn5H1d)
+[NavMesh Tutorial by Table Flip Games](https://youtube.com/playlist?list=PL8lV_joQZ5sfqiNwoJcokJlcrgplW8uSs)
