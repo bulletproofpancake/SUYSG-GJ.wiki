@@ -12,9 +12,10 @@ The bonus questions that might help you think and will take a role in the evalua
 ```
 ---
 # GAME DESIGN
-Create a game similar to this
+Create a game similar to this:
 
 ![gamejam](https://user-images.githubusercontent.com/57520402/126726747-d68f70a3-82b4-4f41-a56f-560a521ca938.gif)
+##### Taken from this [talk](https://youtu.be/NU29QKag8a0) by Renaud Forestié
 
 - Start with a small number of people
 - For each lap, that group doubles
