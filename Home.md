@@ -11,3 +11,15 @@ The bonus questions that might help you think and will take a role in the evalua
 - How would a better leader already be better at the game?
 ```
 ---
+# GAME DESIGN DOCUMENT
+Create a game similar to this
+
+![gamejam](https://user-images.githubusercontent.com/57520402/126726747-d68f70a3-82b4-4f41-a56f-560a521ca938.gif)
+
+- Start with a small number of people
+- For each lap, that group doubles
+- Pressing space stops the flock in order to avoid obstacles
+- Make the timings tight so that there might still be people lost if you stop too early/ too late
+
+## Resources
+[Flock Tutorial by Board to Bits](https://youtube.com/playlist?list=PL5KbKbJ6Gf99UlyIqzV1UpOzseyRn5H1d)
