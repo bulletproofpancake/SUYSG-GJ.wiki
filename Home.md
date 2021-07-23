@@ -20,6 +20,7 @@ Create a game similar to this
 - For each lap, that group doubles
 - Pressing space stops the flock in order to avoid obstacles
 - Make the timings tight so that there might still be people lost if you stop too early/ too late
+- The game ends when there are no more people left
 
 ## Resources
 [Flock Algorithm Tutorial by Board to Bits](https://youtube.com/playlist?list=PL5KbKbJ6Gf99UlyIqzV1UpOzseyRn5H1d)
