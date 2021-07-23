@@ -11,7 +11,7 @@ The bonus questions that might help you think and will take a role in the evalua
 - How would a better leader already be better at the game?
 ```
 ---
-# GAME DESIGN DOCUMENT
+# GAME DESIGN
 Create a game similar to this
 
 ![gamejam](https://user-images.githubusercontent.com/57520402/126726747-d68f70a3-82b4-4f41-a56f-560a521ca938.gif)
