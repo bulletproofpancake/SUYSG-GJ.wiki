@@ -22,4 +22,4 @@ Create a game similar to this
 - Make the timings tight so that there might still be people lost if you stop too early/ too late
 
 ## Resources
-[Flock Tutorial by Board to Bits](https://youtube.com/playlist?list=PL5KbKbJ6Gf99UlyIqzV1UpOzseyRn5H1d)
+[Flock Algorithm Tutorial by Board to Bits](https://youtube.com/playlist?list=PL5KbKbJ6Gf99UlyIqzV1UpOzseyRn5H1d)
